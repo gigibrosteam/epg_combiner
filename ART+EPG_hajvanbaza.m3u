@@ -635,6 +635,10 @@ http://s2.phorious.art:15722/494507501f48440d58224246075327404e045f5948404b585b4
 http://s2.phorious.art:15722/4b47071553484e0628594a440d2d5b42470153534c0806515656450f504d494503475249424b58544f4500595749537389
 #EXTINF:-1 tvg-id="1782" tvg-name="ORF Sport plus HD" tvg-logo="http://mag.link-tv.net:88/stalker_portal/misc/logos/120/1782.jpg" group-title="SPORTSKI ( SPORT )",ORF Sport plus HD
 http://s2.phorious.art:15722/49470f5b1f48440d58224246075327404e045f5948404b585b4d5a06515a5645065d4d49450115524f43065e534c48180810
+#EXTINF:-1 tvg-id="471" tvg-name="Dazn 1" tvg-logo="https://imgs.search.brave.com/a6i20vBu8ca02_ANu4Fwltq_WnlPLilTX6pZYWDKwkE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9paWxp/LmlvL0hTSk9Ec24u/bWQucG5n" group-title="SPORTSKI ( SPORT )",Dazn 1 (de)
+http://s2.phorious.art:15722/4c430615041706560702161045060a1c0806515b5646025b4d494d00475241420d5b514b470515524f43075156494aef2b
+#EXTINF:-1 tvg-id="58" tvg-name="Dazn 2" tvg-logo="https://imgs.search.brave.com/BlhdubVhflUvN4TCYy5RfX0t5UwUPh-Jc2JRcuGEs7g/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy83/Lzc2L0RBWk5fMi5z/dmc" group-title="SPORTSKI ( SPORT )",Dazn 2 (de)
+http://s2.phorious.art:15722/4d4c4b0e0c0a1559080d1c0658000704450f514d4a41054752414319585a4e4e055b504b4d4b58544f440f5c5249dcca
 #EXTINF:-1 tvg-id="1151" tvg-name="UFC-Boxing Channel" tvg-logo="http://mag.link-tv.net:88/stalker_portal/misc/logos/120/1151.png" group-title="SPORTSKI ( SPORT )",UFC-Boxing Channel
 http://s2.phorious.art:15722/49400f5a1f48440d58224246075327404e045f5948404b585b4d5a06515a5645065d4d49450115524f43065e534c46295865
 #EXTINF:-1 tvg-id="1287" tvg-name="DIGI Sport 1 HD" tvg-logo="http://mag.link-tv.net:88/stalker_portal/misc/logos/120/1287.jpg" group-title="SPORTSKI ( SPORT )",DIGI Sport 1 HD
