@@ -4642,10 +4642,6 @@
 <title>In Touch mit Dr. Charles Stanley</title>
 <desc>Pastor Dr. Charles Stanley spricht uber den Glauben an Gott und liefert gute Grunde dafur.</desc>
 </programme>
-<programme start="20270101001351 +0000" stop="20270101003923 +0000" channel="Comedy Central De">
-<title>Malcolm mittendrin</title>
-<desc>Kurz vor der Geburt des Babys bekommt Lois ungebetenen, nervtotenden Besuch von ihrer Grossmutter Ida. Lois heckt einen Plan aus, um die Frau wieder loszuwerden, doch gerade dann platzt ihre Fruchtblase.</desc>
-</programme>
 <programme start="20270101003923 +0000" stop="20270101010145 +0000" channel="Comedy Central De">
 <title>Last Man Standing</title>
 <desc>Mike und Vanessa haben ein Problem damit, dass Mandy und Kyle bei ihrem Umzug so trodeln. Dementsprechend setzen sie ihnen ein Ultimatum, um ihnen etwas Druck zu machen. Das scheint das Umzugspaar jedoch nicht wirklich zu interessieren.</desc>
@@ -5266,6 +5262,10 @@
 <title>MDR SACHSENSPIEGEL</title>
 <desc>Das Regionalmagazin berichtet von den wichtigsten Ereignissen im Freistaat Sachsen.</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102024500 +0000" channel="MDR Sachsen">
+<title>Neujahrsansprache des Ministerprasidenten Michael Kretschmer</title>
+<desc>Der Ministerprasidenten Michael Kretschmer tragt eine Ansprache zum neuen Jahr vor.</desc>
+</programme>
 <programme start="20270101000000 +0000" stop="20270101013000 +0000" channel="MDR Thuringen HD">
 <title>Musik zum Tanzen</title>
 <desc>Fur einen musikalisch gelungenen Start in das neue Jahr spielt die Sendung durchgehend gute Musik.</desc>
@@ -5393,6 +5393,10 @@
 <programme start="20270102021500 +0000" stop="20270102024000 +0000" channel="MDR Thuringen HD">
 <title>MDR SACHSENSPIEGEL</title>
 <desc>Das Regionalmagazin berichtet von den wichtigsten Ereignissen im Freistaat Sachsen.</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102024500 +0000" channel="MDR Thuringen HD">
+<title>Neujahrsansprache des Ministerprasidenten Michael Kretschmer</title>
+<desc>Der Ministerprasidenten Michael Kretschmer tragt eine Ansprache zum neuen Jahr vor.</desc>
 </programme>
 <programme start="20261231235000 +0000" stop="20270101004500 +0000" channel="BR Fernsehen Sud HD">
 <title>Django Asul: Ruckspiegel 2026</title>
@@ -6029,6 +6033,10 @@
 <title>Cuvaj me s leda 2</title>
 <desc>Hitman’s Wife’s Bodyguard</desc>
 </programme>
+<programme start="20270102024100 +0000" stop="20270102043000 +0000" channel="Alfa TV Sa">
+<title>Ubojice</title>
+<desc>Killers</desc>
+</programme>
 <programme start="20261231233400 +0000" stop="20270101010500 +0000" channel="RTRS.">
 <title>Zadnja stanica</title>
 <desc>TerminalU mracnom sredistu velikog, neznanog grada, odvijaju se price o dva kriminalca u zlokobnoj misiji, o ucitelju koji se bori sa zlokobnom bolesti i zagonetnom nocnom nadgledniku vlakova...</desc>
@@ -6114,6 +6122,10 @@
 <programme start="20270102021500 +0000" stop="20270102024000 +0000" channel="RTRS.">
 <title>Srpska danas ®</title>
 <desc>Srpska danas</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102031500 +0000" channel="RTRS.">
+<title>Dnevnik 2 ®</title>
+<desc>Dnevnik 2</desc>
 </programme>
 <programme start="20270101000000 +0000" stop="20270101011500 +0000" channel="Arena Sport 1 FullHD HR hevc">
 <title>LIGA PRVAKA: SAZETAK, nogomet</title>
@@ -7234,6 +7246,10 @@
 <title>Klaus Eckel - Die besten Momente</title>
 <desc>A ║ 2022Er ist einer der beliebtesten Kabarettisten des Landes, seine Vorstellungen weit im Voraus ausverkauft: Klaus Eckel. Keiner spricht so schnell wie er, niemand setzt so viele Pointen in der Minute. Anlass genug, um dem Star der Kleinkunst ein Denkmal zu errichten. ORF III hat sich durch die Buhnenprogramme gewuhlt und zeigt zahlreiche Highlights aus seinen Programmen sowie unbekannte Schatze aus dem Archiv.</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102032500 +0000" channel="ORF III HD">
+<title>Duringer und Resetarits: Silvestergala</title>
+<desc>A ║ 2022Die beiden Grossen des heimischen Kabaretts wollten immer schon etwas gemeinsam machen. Also haben sie sich - anlasslich des Jahreswechsels - zusammengetan und spielen Nummern aus den Einzelprogrammen der beiden, aber eben mit dialogverteilten Rollen. Und naturlich haben sie auch eine besonders schone Silvesternummer fur diesen Lachschlager neu geschrieben.</desc>
+</programme>
 <programme start="20261231235500 +0000" stop="20270101013500 +0000" channel="TV 8">
 <title>Un libro sotto l&apos;albero</title>
 <desc>2024 ║ 6+ ║ US, CAUna redattrice di successo cerca di ritrovare la scintilla creativa smarrita ormai da un anno. Nel tentativo di rinnovarsi, si prende una pausa dal lavoro e si ritrova a collaborare con un libraio intrigante e affascinante.Michael RobisonJulie Gonzalo Brendan Penny Kaitlyn Bernard Christiaan Westerveld Kheon Clarke Christine Chatelain Nicole Oliver Darcy Laurie.</desc>
@@ -8260,10 +8276,6 @@
 <programme start="20270102021006 +0000" stop="20270102025022 +0000" channel="kabel eins Doku">
 <title>Unerklarliche Phanomene - Ancient Aliens</title>
 <desc>Uberall auf der Welt gibt es Menschen, die behaupten, von Ausserirdischen entfuhrt worden zu sein.</desc>
-</programme>
-<programme start="20270101003000 +0000" stop="20270101004000 +0000" channel="Minimax">
-<title>Sestre 3, ep. 20.</title>
-<desc>The Sisters„The Sisters“ je komedija o svakodnevnom zivotu dve sestre, od kojih jedna ima 7, a druga 13 godina. Marin je i dalje dete, dok njena starija sestra Vendi ulazi u tinejdzerske godine. Obe su temperamentne, veoma razlicite licnosti i obozavaju se! Marin je naivna, simpaticna, veoma hiperaktivna i veoma napadna. Ona uvek smislja lude ideje da bi privukla paznju svoje sestre, dok Vendi vise tezi zivotu odrasle osobe. Ova komedija karaktera govori o bratstvu/sestrinstvu.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101005500 +0000" channel="Minimax">
 <title>Sestre 3, ep. 21.</title>
@@ -10082,10 +10094,6 @@
 <programme start="20270102012500 +0000" stop="20270102030500 +0000" channel="Fight Network">
 <title>Cage Warriors 182 (San Diego)</title>
 </programme>
-<programme start="20261231231500 +0000" stop="20270101003900 +0000" channel="Laudato TV">
-<title>Koncert Progledaj srcem vol. 6 - Stadion Maksimir, Zagreb 2022. - 3. dio</title>
-<desc>Progledaj srcemNajveci hrvatski glazbeni dogadaj suvremene duhovne glazbe.</desc>
-</programme>
 <programme start="20270101003900 +0000" stop="20270101035200 +0000" channel="Laudato TV">
 <title>Domoljubni koncert ’Domu mom’ - Arena Zagreb, 2025.</title>
 <desc>Koncert ’Domu mom’Proslavimo zajedno Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja, dan ponosa, sjecanja i zahvalnosti svima koji su svojom hrabroscu i zrtvom omogucili slobodu nase domovine. U ovom posebnom danu prisjecamo se vrijednosti koje nas povezuju – zajednistva, ljubavi prema domovini, vjernosti i zahvalnosti prema onima koji su stali u njezinu obranu. Tim povodom donosimo snimku domoljubnog koncerta „Domu mom“ – vecer ispunjenu emocijama, ponosom i pjesmama koje bude osjecaj...</desc>
@@ -10646,10 +10654,6 @@
 <title>Raboti na nacin - Boyle calışır, ep. 10. ®</title>
 <desc>Raboti na nacin - Boyle calışır</desc>
 </programme>
-<programme start="20261231230020 +0000" stop="20270101004006 +0000" channel="Warner TV Film">
-<title>Judge Dredd</title>
-<desc>Man schreibt das dritte Jahrtausend. Die Menschen leben in Mega-Stadten und es herrscht Chaos. Die Losung: Machtvolle Kampfmaschinen werden kreiert und ausgestattet mit allumfassender Macht - Recht, Gesetz und Justiz in einer Hand, die Judges. In Mega City One lebt der beste unter ihnen, Judge Dredd. Sein Bruder Rico will die Herrschaft an sich reissen. Dazu muss er zuerst Dredd aus dem Verkehr ziehen und hangt ihm einen Mord an. Von nun an muss Dredd auf eigene Faust um Recht und Ehre kampfen.</desc>
-</programme>
 <programme start="20270101004006 +0000" stop="20270101022637 +0000" channel="Warner TV Film">
 <title>The Specialist</title>
 <desc>May Munro heuert den ehemaligen Sprengstoffexperten Ray Quick an, um Rache an den Mordern ihrer Eltern zu nehmen. Ihr Ziel ist es, Joe Leon, Chef eines Drogenkartells in Miami, und dessen Sohn in die Luft zu sprengen. Doch Ray ahnt nicht, dass May keineswegs die ist, die sie vorgibt zu sein. Sie hat ausgezeichnete Verbindungen in die Unterwelt von Miami - und sie weiss zu viel. Fur Ray wird es ein riskantes Unternehmen.</desc>
@@ -10973,10 +10977,6 @@
 <programme start="20270102023800 +0000" stop="20270102024300 +0000" channel="arte HD de">
 <title>50 Shades of Greek</title>
 <desc>Ares ist der Gott des schrecklichen Krieges, der Blutbader und Massaker. Zur Besorgnis der Gotter haufen sich seine Wutanfalle. Fraglich ist, ob fur den Kampflustigen mit einem Anti-Aggressionstraining geholfen werden kann.</desc>
-</programme>
-<programme start="20261231231500 +0000" stop="20270101004000 +0000" channel="TV K1">
-<title>Zikina dinastija</title>
-<desc>Zika (Dragomir Bojanic Gidra) i Milan (Marko Todorovic) misle da njihovog unuka (Nikola Kojo) ne zanimaju zene i pocinju strepiti da “ne zastrani” poput Stevea Carringtona iz popularne serije “Dinastija”. Djedovi odlaze doktoru Nedeljkovicu (Bata Zivojinovic) traziti pomoc kako im unuk ne bi postao homoseksualac. Medutim, Zika ne vjeruje modernoj medicini pa odluci poduzeti mjere za koje on misli da djeluju.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101021000 +0000" channel="TV K1">
 <title>Sneg, uz moguci Bozic</title>
@@ -11427,9 +11427,6 @@
 <programme start="20270102010000 +0000" stop="20270102070000 +0000" channel="VTV Varazdin">
 <title>Odjava programa</title>
 </programme>
-<programme start="20270101000000 +0000" stop="20270101004000 +0000" channel="Nasa TV Mk">
-<title>Profit</title>
-</programme>
 <programme start="20270101004000 +0000" stop="20270101012000 +0000" channel="Nasa TV Mk">
 <title>Sam svoj gazda</title>
 </programme>
@@ -11543,10 +11540,6 @@
 </programme>
 <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="Nasa TV Mk">
 <title>Profit</title>
-</programme>
-<programme start="20270101001000 +0000" stop="20270101004000 +0000" channel="N1 BiH">
-<title>Pregled godine - Scena</title>
-<desc>Vijesti iz kulture koje su obiljezile 2026. godinu donosi Amila Mrkonja.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101011000 +0000" channel="N1 BiH">
 <title>Pregled godine - Scena</title>
@@ -12308,10 +12301,6 @@
 </programme>
 <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="SOS Kanal">
 <title>SOS</title>
-</programme>
-<programme start="20261231230900 +0000" stop="20270101003900 +0000" channel="RTS 1">
-<title>Andre Riju - White Christmas</title>
-<desc>Andre Rieu’s White ChristmasU prvim minutima 2027. godine gledaoci Prvog programa Radio-televizije Srbije imace priliku da uzivaju u koncertu &quot;White Christmas&quot; Andrea Rijua.</desc>
 </programme>
 <programme start="20270101003900 +0000" stop="20270101030400 +0000" channel="RTS 1">
 <title>Dvije sestre za kralja</title>
@@ -13377,6 +13366,10 @@
 <title>Srpska danas ®</title>
 <desc>Srpska danas</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102031500 +0000" channel="RTRS">
+<title>Dnevnik 2 ®</title>
+<desc>Dnevnik 2</desc>
+</programme>
 <programme start="20261231225300 +0000" stop="20270101050000 +0000" channel="RTRS Plus">
 <title>Koncert</title>
 <desc>Nastupi raznih izvodaca iz oblasti muzike.</desc>
@@ -13620,6 +13613,9 @@
 <programme start="20270102015000 +0000" stop="20270102024000 +0000" channel="RTS Svet">
 <title>Sasvim prirodno-specijal: Andaluzija ®</title>
 <desc>Sasvim prirodno</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102031000 +0000" channel="RTS Svet">
+<title>Tajna praznicne jelke</title>
 </programme>
 <programme start="20261231234000 +0000" stop="20270101012300 +0000" channel="RTV 1">
 <title>Footloose</title>
@@ -14302,6 +14298,9 @@
 </programme>
 <programme start="20270102012000 +0000" stop="20270102024000 +0000" channel="KCN 1">
 <title>Serija</title>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102040500 +0000" channel="KCN 1">
+<title>Muzicki koncert</title>
 </programme>
 <programme start="20270101002000 +0000" stop="20270101005000 +0000" channel="RTV Novi Pazar">
 <title>Koncert Seka Aleksic mini koncert</title>
@@ -15439,6 +15438,12 @@
 <title>#REPORTAZE: Disleksija</title>
 <desc>#REPORTAZE</desc>
 </programme>
+<programme start="20270102023900 +0000" stop="20270102024000 +0000" channel="HRT 4">
+<title>Bez komentara</title>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102032500 +0000" channel="HRT 4">
+<title>Pregled dana</title>
+</programme>
 <programme start="20261231234000 +0000" stop="20270101041000 +0000" channel="Nova TV">
 <title>S Novom do jutra</title>
 <desc>Novogodisnja emisija donosi brojne hitove i zabavne trenutke koje ce gledatelje drzati budnima i veselima do sitnih jutarnjih sati.</desc>
@@ -15893,10 +15898,6 @@
 <title>Dvorac: Sam svoj majstor 4, ep. 1.</title>
 <desc>Chateau DIY</desc>
 </programme>
-<programme start="20270101001500 +0000" stop="20270101004000 +0000" channel="RTL Living">
-<title>Tacoma FD 1, ep. 6.</title>
-<desc>Tacoma FDU gradu Tacomi pozara nema mnogo pa se ekipa vatrogasne postaje vise bavi onim manje herojskim stranama svog posla. Postaju predvode zapovjednik Terry McConky (Kevin Heffernan) i kapetan Eddie Penisi mladi (Steve Lemme). Terry je ozenjen Eddiejevom sestrom Vicky (Heather Mazur), a Eddie je sin vatrogasnog povjerenika Eddieja Penisija starijeg (Joe Pantoliano). Smjenu A cine jos bolnicar Granfield „Granny“ Smith (Marcus Henderson), dobronamjerni, ali priglupi vozac vatrogasnog kamiona Ike...</desc>
-</programme>
 <programme start="20270101004000 +0000" stop="20270101010000 +0000" channel="RTL Living">
 <title>Mamica 5, ep. 3.</title>
 <desc>MomChristy otkriva da su ona i mladi kolega student Cooper (gostujuca zvijezda Michael Angarano) odlicna ekipa i u predavaonici i izvan nje. U meduvremenu se Bonnie iskaze kad odnedavno trijezna i cista Natasha pocne strahovati da se ne moze nositi s majcinstvom.</desc>
@@ -16036,6 +16037,10 @@
 <programme start="20270102014000 +0000" stop="20270102024000 +0000" channel="RTL Living">
 <title>Love Island: USA 6, ep. 21. ®</title>
 <desc>Love Island USA</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102034500 +0000" channel="RTL Living">
+<title>Brak na prvu: Australija 11, ep. 16. ®</title>
+<desc>Married at First Sight: Australia</desc>
 </programme>
 <programme start="20270101001500 +0000" stop="20270101005500 +0000" channel="RTL Crime">
 <title>Chicago P.D. 5, ep. 10.</title>
@@ -18371,6 +18376,10 @@
 </programme>
 <programme start="20270102021500 +0000" stop="20270102024000 +0000" channel="Tv Sarajevo">
 <title>Muzika na TVSA- Neno Muric</title>
+<desc>Muzika na TVSA</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102030000 +0000" channel="Tv Sarajevo">
+<title>Muzika na TVSA - Nihad Alibegovic</title>
 <desc>Muzika na TVSA</desc>
 </programme>
 <programme start="20270101003000 +0000" stop="20270101011500 +0000" channel="TV Vogosca BNV">
@@ -26629,6 +26638,10 @@
 <title>Merlin 4, ep. 6.</title>
 <desc>The Adventures of Merlin</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102034500 +0000" channel="SciFi">
+<title>Merlin 4, ep. 7.</title>
+<desc>The Adventures of Merlin</desc>
+</programme>
 <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="Discovery">
 <title>Carfellas 1, ep. 2.</title>
 <desc>Upoznajte Majkija, Tomija i Marija: trojicu bucnih, strastvenih njujorskih Italijana koji vode posao s polovnim vozilima. Ovaj trojac pokusava da zaradi kupovinom i popravkom kola.</desc>
@@ -28355,6 +28368,10 @@
 <programme start="20270102015000 +0000" stop="20270102024000 +0000" channel="TLC">
 <title>Emergency Room (Norway) 1, ep. 1.</title>
 <desc>Emergency Room (Norway)</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102043000 +0000" channel="TLC">
+<title>Moj gojazan zivot 4, ep. 11.</title>
+<desc>My 600lb Life</desc>
 </programme>
 <programme start="20270101000000 +0000" stop="20270101004500 +0000" channel="Crime  Investigation">
 <title>Zlocin u tijeku 1, ep. 7.</title>
@@ -30575,10 +30592,6 @@
 <programme start="20270102015600 +0000" stop="20270102025100 +0000" channel="Pink Soap">
 <title>Bandolera</title>
 </programme>
-<programme start="20270101001600 +0000" stop="20270101004100 +0000" channel="Pink Reality">
-<title>Farma Izbor sluga</title>
-<desc>FarmaNovoizabrani gazda bira farmere koji ce mu biti &quot;sluge&quot; tekuce nedelje</desc>
-</programme>
 <programme start="20270101004100 +0000" stop="20270101005400 +0000" channel="Pink Reality">
 <title>Farma Pijaca</title>
 <desc>FarmaOdlazak novog gazde sa slugama na pijacu gde ce se svi potruditi da donesu sto vise namirnica za farmere...</desc>
@@ -31346,10 +31359,6 @@
 <programme start="20270102015400 +0000" stop="20270102025100 +0000" channel="Pink Kuvar">
 <title>Svetska kuhinja u Parizu</title>
 <desc>Globe Cooker</desc>
-</programme>
-<programme start="20270101003700 +0000" stop="20270101004100 +0000" channel="Pink Fashion">
-<title>F Selection - Marina Milovanovic, SS - BG 09</title>
-<desc>F SelectionPratite revije s najvecih modnih dogadanja u zemlji i regiji!</desc>
 </programme>
 <programme start="20270101004100 +0000" stop="20270101004600 +0000" channel="Pink Fashion">
 <title>F Selection - Zvonko Markovic - BG 08</title>
@@ -32239,10 +32248,6 @@
 <programme start="20270101235000 +0000" stop="20270102032000 +0000" channel="Pink Show">
 <title>Pinkovo Novogodisnje veselje</title>
 <desc>Gledaoce TV Pink, sada vec tradicionalno, za docek Nove godine ocekuje veliko „Pinkovo novogodisnje narodno veselje“, u utorak 31. decembra, sa pocetkom u 20 casova. I ove godine, milionski auditorijum docekace Novu 2025. godinu upravo uz kanal TV Pink, jer ce se u izvodenju najvecih hitova narodne i zabavne muzike smenjivati veliki broj kako legendarnih, tako i mladih, sve popularnijih pevaca.</desc>
-</programme>
-<programme start="20261231230000 +0000" stop="20270101004100 +0000" channel="Pink Super Kids">
-<title>Kako izdresirati zmaja 3</title>
-<desc>How to Train Your Dragon: The Hidden WorldSve je pocelo kao nevjerojatno prijateljstvo izmedu adolescentskog Vikinga i strasnog zmaja Nocni bijes i razvilo se u epsku avanturu koja se proteze u njihovim zivotima. Sada vladar Berka uz Astrid, Stucko je stvorio velicanstvenu kaoticnu utopiju zmajeva. Kada se Stucko i Bezubica iznenada susrecu sa zenskom vrstom nocnog bijesa, moraju napustiti jedinstveni dom kojeg su poznavali i otputovati u skriveni svijet za koji vecina vikinga vjeruje da je samo mit. Kako se otkriju njihove prave...</desc>
 </programme>
 <programme start="20270101004100 +0000" stop="20270101005300 +0000" channel="Pink Super Kids">
 <title>K3</title>
@@ -33646,10 +33651,6 @@
 <programme start="20270102004500 +0000" stop="20270102041000 +0000" channel="RTL Kockica">
 <title>Kraj programa</title>
 </programme>
-<programme start="20270101003000 +0000" stop="20270101004000 +0000" channel="Cartoonito">
-<title>Grizli i plavi glodavci 2, ep. 42.</title>
-<desc>Grizzy et les LemmingsVelik je kao medo, snazan kao medo, pametan… kao medo. Ni jedna se zivotinja ne suprotstavlja Grizliju. Osim leminga…</desc>
-</programme>
 <programme start="20270101004000 +0000" stop="20270101005000 +0000" channel="Cartoonito">
 <title>Grizli i plavi glodavci 2, ep. 43.</title>
 <desc>Grizzy et les LemmingsVelik je kao medo, snazan kao medo, pametan… kao medo. Ni jedna se zivotinja ne suprotstavlja Grizliju. Osim leminga…</desc>
@@ -34182,6 +34183,10 @@
 <title>Gospodin Bean: Crtana serija 4, ep. 27.</title>
 <desc>Mr. Bean: The Animated Series</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102025000 +0000" channel="Cartoonito">
+<title>Gospodin Bean: Crtana serija 1, ep. 38.</title>
+<desc>Mr. Bean: The Animated Series</desc>
+</programme>
 <programme start="20270101002000 +0000" stop="20270101004500 +0000" channel="Nickelodeon hr">
 <title>Kuca obitelji Glasnic 7, ep. 3.</title>
 <desc>The Loud HouseLola se bori smiriti zelju za slatkim kad je mama izazove da izdrzi cijeli tjedan bez slastica. // Lincoln nastoji impresionirati Fantasticnog Brailstera kada ga odaberu za pomocnika u Dvorcu iluzija.</desc>
@@ -34465,10 +34470,6 @@
 <programme start="20270102023500 +0000" stop="20270102025500 +0000" channel="Nickelodeon hr">
 <title>Patrikov zvjezdani sou 5, ep. 9.</title>
 <desc>The Patrick Star Show</desc>
-</programme>
-<programme start="20270101003000 +0000" stop="20270101004000 +0000" channel="Cartoon Network">
-<title>Gumballov cudesni svijet 1, ep. 34.</title>
-<desc>The Amazing World of GumballAnais je uvjerena da Tina Rex zlostavlja Gumballa.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101005000 +0000" channel="Cartoon Network">
 <title>Gumballov cudesni svijet 1, ep. 36.</title>
@@ -34994,9 +34995,9 @@
 <title>Gumballov cudesni svijet 6, ep. 1.</title>
 <desc>The Amazing World of Gumball</desc>
 </programme>
-<programme start="20270101003600 +0000" stop="20270101003900 +0000" channel="Baby TV">
-<title>Zatvori oci, ep. 1.</title>
-<desc>Close Your EyesClose your eyes, sit back, and relax. It’s time to go to bed.</desc>
+<programme start="20270102024000 +0000" stop="20270102025000 +0000" channel="Cartoon Network">
+<title>Gumballov cudesni svijet 6, ep. 5.</title>
+<desc>The Amazing World of Gumball</desc>
 </programme>
 <programme start="20270101003900 +0000" stop="20270101004300 +0000" channel="Baby TV">
 <title>Zatvori oci, ep. 2.</title>
@@ -36566,9 +36567,9 @@
 <title>Kiku, ep. 3.</title>
 <desc>Kiku</desc>
 </programme>
-<programme start="20270101003500 +0000" stop="20270101004000 +0000" channel="Hitovci">
-<title>FLIP FLAP: Cirkus</title>
-<desc>Flip FlapU ovom serijalu dvije znatizeljne ribice istrazuju uzbudljiv i magican svijet cirkusa. Kroz komediju isprobavaju razlicite cirkuske tacke i rutine, upustajuci se u lagane, fiktivne situacije dok uce o timskom radu i performansu. „Flip i Flap: Cirkus“ gledajte samo na Hayatovcima.</desc>
+<programme start="20270102023900 +0000" stop="20270102024200 +0000" channel="Baby TV">
+<title>Kiku, ep. 4.</title>
+<desc>Kiku</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101005000 +0000" channel="Hitovci">
 <title>FLIP FLAP: Cirkus</title>
@@ -39223,6 +39224,10 @@
 <title>Ein buntes Weihnachtsfest</title>
 <desc>Der Grundschullehrer Ryan Tanner ist farbenblind. Aus diesem Grund hat er eine Abneigung gegenuber der Weihnachtszeit, da er die bunten Lichter und Dekorationen schlichtweg nicht sehen kann. Die verwitwete Optometristin Michelle will ihm jedoch mit einer besonderen Brille helfen, mit der man die Welt in all ihren bunten Farben sehen kann. Langsam entwickelt sich zwischen den beiden eine besondere Verbindung.</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102024500 +0000" channel="Romance TV DE">
+<title>Paare</title>
+<desc>Betrogen werden ist eine schreckliche Erfahrung. Aylin Tezel und Kostja Ullmann zeigen, welche Wahl man hat, das dem Partner verstandlich zu machen. Da heisst es zeigen, was man noch so drauf hat. Mit der Ex, mit der ersten Liebe, mit dem Kioskbesitzer.</desc>
+</programme>
 <programme start="20270101001106 +0000" stop="20270101010046 +0000" channel="DMAX">
 <title>Speed Cops - Poser und Raser im Visier</title>
 <desc>Die Kommissare Florian und Stefan halten am Bahnhof in Wiesbaden Ausschau nach verdachtigen Fahrzeugen. Plotzlich rast eine Mercedes-C-Klasse an ihnen vorbei. Die Beamten nehmen die Verfolgung auf.</desc>
@@ -39658,10 +39663,6 @@
 <programme start="20270102020600 +0000" stop="20270102025109 +0000" channel="Discovery DE">
 <title>Great White Assassins - Orcas vs. Weisse Haie</title>
 <desc>Eine Forscherin wagt sich an die Front des Revierkampfs zwischen Killerwalen und Weissen Haien. In Sudafrika haben Orcas nachweislich Jagd auf Weisse Haie gemacht, nun erkunden die Forscher, ob sich ein ahnliches Szenario auch im Sudpazifik abspielt.</desc>
-</programme>
-<programme start="20261231235527 +0000" stop="20270101004101 +0000" channel="NatGeo Wild HD">
-<title>Gefahrliche Begegnungen der tierischen Art</title>
-<desc>Baren im Whirlpool, Waschbaren in der Kuche, Alligatoren vor der Tur: Immer ofter dringen Wildtiere in menschliche Lebensraume ein. Diese Folge zeigt, warum es zu solchen Begegnungen kommt. Doch was steckt wirklich hinter diesen Aufnahmen?</desc>
 </programme>
 <programme start="20270101004101 +0000" stop="20270101012636 +0000" channel="NatGeo Wild HD">
 <title>Gefahrliche Begegnungen der tierischen Art</title>
@@ -41941,6 +41942,10 @@
 <title>The Blacklist</title>
 <desc>Als Red und die Taskforce nach Liz suchen, setzt sie einen Plan um, der katastrophale Folgen hat.</desc>
 </programme>
+<programme start="20270102023849 +0000" stop="20270102032126 +0000" channel="Atlantic HD">
+<title>The Blacklist</title>
+<desc>Die Taskforce ist auf der Jagd nach einer Organisation von Bankraubern. Die Gruppe hat sich besonders darauf spezialisiert, von anderen Kriminellen zu stehlen. Ausserdem wird neues Licht auf einen alten Blacklist-Fall geworfen.</desc>
+</programme>
 <programme start="20261231230913 +0000" stop="20270101005836 +0000" channel="Cinema HD">
 <title>Obsession - Du sollst mich lieben</title>
 <desc>Um das Herz seiner heimlichen Angebetenen endgultig zu gewinnen, zerbricht ein hoffnungsloser Romantiker den geheimnisvollen Wunschzweig namens One Wish Willow. Zunachst geht sein sehnlichstes Verlangen tatsachlich in Erfullung, und die begehrte Frau erwidert seine Gefuhle. Doch die vermeintlich perfekte Liebe nimmt schnell bedrohliche Zuge an, als er erkennen muss, dass die Erfullung dieses dunklen Wunsches einen hohen und unheimlichen Preis fordert.</desc>
@@ -43412,6 +43417,10 @@
 <title>Jurnalul Trinitas</title>
 <desc>Diverse</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102030000 +0000" channel="Hora TV">
+<title>Forum cultural</title>
+<desc>Diverse</desc>
+</programme>
 <programme start="20270101003000 +0000" stop="20270101030000 +0000" channel="ProCinema">
 <title>Forme de bunătate</title>
 <desc>Horror, Film/Feature Film ║ 18+Horror, Film/Feature Film ║ 18+</desc>
@@ -43619,10 +43628,6 @@
 <programme start="20270102004000 +0000" stop="20270102050000 +0000" channel="DIGI ANIMAL WORLD">
 <title>Inchiderea programului</title>
 <desc>Inchiderea Programului</desc>
-</programme>
-<programme start="20270101001500 +0000" stop="20270101004000 +0000" channel="Disney Channel ro">
-<title>Piloţii de Drone</title>
-<desc>Cartoon, Series/Animation ║ 0+Enki e fascinat de un submarin şi de pilotul SirenelorMelique Berger - Queen ScarlettAnaSofia Bianchi - MouseJulien Bagnol-RoySylvain Dos SantosPierre Sissmann.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101010000 +0000" channel="Disney Channel ro">
 <title>Piloţii de Drone: The Predator Race</title>
@@ -46877,6 +46882,10 @@
 <title>Un milione di piccole cose</title>
 <desc>S5E9 ║ Buona festa del papa ║ 2023 ║ 12+ ║ USAlla vigilia della festa del papa, Gary sogna suo padre e sente il peso della perdita. Nel frattempo, Maggie si convince che Javier stia tentando di mettersi in contatto con Gary dall&apos;aldila.D.J. NashDavid Giuntoli Romany Malco Allison Miller Christina Marie Moses Grace Park James Roday Rodriguez Stephanie Szostak Lizzy Greene Tristan Byon Chance Hurstfield Floriana Lima.</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102032000 +0000" channel="Rai Due">
+<title>Un milione di piccole cose</title>
+<desc>S5E10 ║ Venditore nell&apos;anima ║ 2023 ║ 12+ ║ USE arrivato il momento di svuotare casa Dixon, che Delilah e finalmente riuscita a vendere. Greta valuta un&apos;offerta della madre di Katherine, mentre Sophie e Tyrell discutono del futuro.David Giuntoli Romany Malco Allison Miller Christina Marie Moses Grace Park James Roday Rodriguez Stephanie Szostak Lizzy Greene Tristan Byon Chance Hurstfield Floriana Lima.</desc>
+</programme>
 <programme start="20261231215500 +0000" stop="20270101011500 +0000" channel="Rai Tre">
 <title>Blob</title>
 <desc>Il fluido che uccide ║ 2026 ║ ITVenti minuti di surrogato televisivo. La TV smontata, rimontata e messa a nudo attraverso un collage di frammenti per svelare cosa i video e i loro protagonisti di tutti i giorni ci dicono della realta.</desc>
@@ -48553,10 +48562,6 @@
 <title>Lo straordinario mondo di Gumball</title>
 <desc>S3 ║ Serie Tv, Animazione Famiglia ║ 2014 ║ 4,2665 ║ Regno Unito,  GermaniaGumball e Darwin scoprono che il preside Brown non e&apos; laureato e lui le pensa tutte per comprare il loro silenzio.Mic Graves, Antoine PerezNicolas Cantu - Gumball Watterson (voice) Kyla Kowalewski - Anais Watterson (voice) Donielle T. Hansley Jr. - Darwin Watterson (voice) Christian J. Simon - Darwin Watterson (voice) Teresa Gallagher - Nicole Watterson / Penny Fitzgerald / Teri / Mrs. Robinson (voice) Dan Russell - Richard Watterson / Patrick Fitzgerald (voice) Kerry Shale - Larry Needlemeyer / Leslie / Bobert / Hector / Additional Voices (voice) Jacob Hopkins - Gumball Watterson (voice) Terrell Ransom Jr. - Darwin Watterson (voice) Logan Grove - Gumball Watterson (voice).</desc>
 </programme>
-<programme start="20270101003000 +0000" stop="20270101004000 +0000" channel="Nove">
-<title>Sam il pompiere</title>
-<desc>S15E11 ║ La nuova biblioteca ║ 2023 ║ 0+ ║ GBL&apos;inaugurazione della nuova biblioteca della comunita e in pericolo quando Mandy si accorge che non ci sono abbastanza libri per tutti. Mandy manda Norman e James a prendere altri libri, e li incoraggia a prendere una scorciatoia pericolosa.</desc>
-</programme>
 <programme start="20270101004000 +0000" stop="20270101004500 +0000" channel="Nove">
 <title>Sam il pompiere</title>
 <desc>S15E12 ║ Te flambe ║ 2023 ║ 0+ ║ GBI pionieri di Pontypandy hanno il compito di preparare una semplice tazza di te per ottenere un distintivo e un nuovo gilet da pioniere, ma Peter e Mandy interpretano male le istruzioni e appiccano un incendio nella foresta.Colleen Morton, William Gordon, Connor Ferguson.</desc>
@@ -49153,9 +49158,9 @@
 <title>Simone</title>
 <desc>S5E49 ║ La tristezza del Professor Lupo ║ 2025 ║ 0+ ║ FRSimone e Lulu vorrebbero fare tanti giochi al parco, ma la mamma dice a Simone che ha poco tempo a disposizione.Julien Cayot.</desc>
 </programme>
-<programme start="20261231235500 +0000" stop="20270101004000 +0000" channel="ZDF Neo">
-<title>Nicht nachmachen!</title>
-<desc>Die chaotischen Moderatoren zeigen, wie man einen Autoreifen auf gar keinen Fall wechseln sollte. Ausserdem bauen sie einen Wildwasser-Rafting-Parcours auf dem Bauernhofgelande und versuchen, ihren Stall mit dem Traktor zu ziehen.</desc>
+<programme start="20270102024000 +0000" stop="20270102024500 +0000" channel="Nove">
+<title>Simone</title>
+<desc>S5E31 ║ Il mega frisbee ║ 2025 ║ 0+ ║ FRAl parco, Simone e Ferdinando trovano un frisbee in un cespuglio e decidono di giocarci, ma non sono molto bravi, quindi si trasformano in supereroi per poterlo lanciare lontano.Julien Cayot.</desc>
 </programme>
 <programme start="20270101004000 +0000" stop="20270101012500 +0000" channel="ZDF Neo">
 <title>Nicht nachmachen!</title>
@@ -50819,6 +50824,10 @@
 <programme start="20270102020000 +0000" stop="20270102024000 +0000" channel="RTL Crime DE">
 <title>CSI: Miami</title>
 <desc>Wahrend der Gerichtsverhandlung gegen den Anfuhrer der Mala-Noche-Gang kann dieser mit Hilfe eines Zeugen fluchten. Bei einer wilden Schiesserei wird ein Gerichtsdiener getotet. Dann stirbt Marisol bei einem Uberfall der Mala Noche.</desc>
+</programme>
+<programme start="20270102024000 +0000" stop="20270102032000 +0000" channel="RTL Crime DE">
+<title>CSI: Miami</title>
+<desc>Horatio ist auf der Jagd nach Antonio Riaz, der den Mord an Marisol angeordnet hat. Bei der Untersuchung eines Tatortes, an dem funf Mitglieder der Mala Noche erschossen wurden, lauft ein Polizist in eine Sprengfalle und wird getotet.</desc>
 </programme>
 <programme start="20270101001000 +0000" stop="20270101013000 +0000" channel="Prva World">
 <title>Beskrajna ljubav</title>
@@ -56804,10 +56813,6 @@
 <title>Blic dan</title>
 <desc>Ova emisija ugostice najzanimljivije licnosti iz sveta soubiznisa i uputiti vas u najnovija najzanimljivija desavanja iz sveta poznatih.Type: Program; Genre: Info; Cast: ; Director: ; Release Year: ; Ova emisija ugostice najzanimljivije licnosti iz sveta soubiznisa i uputiti vas u najnovija najzanimljivija desavanja iz sveta poznatih. Uz drustveno odgovorne teme, tu su i desavanja u gradu i slika Srbije iz novog ugla.</desc>
 </programme>
-<programme start="20261231230900 +0000" stop="20270101003900 +0000" channel="Test 9">
-<title>Andre Riju - White Christmas</title>
-<desc>Andre Rieu’s White ChristmasU prvim minutima 2027. godine gledaoci Prvog programa Radio-televizije Srbije imace priliku da uzivaju u koncertu &quot;White Christmas&quot; Andrea Rijua.</desc>
-</programme>
 <programme start="20270101003900 +0000" stop="20270101030400 +0000" channel="Test 9">
 <title>Dvije sestre za kralja</title>
 <desc>The Other Boleyn GirlMary, pratilja u sluzbi Katarine Aragonske, sretno je udana zena sve dok je njezina obitelj ne prisili da postane kraljeva ljubavnica. Mary je uzasnuta tom zamisli, ali mora udovoljiti zeljama svoje obitelji. Nedugo zatim ona se zaljubi u mladog kralja i rodi mu sina. Medutim, kraljev se interes okrece drugim zenama, pa bespomocna Mary iznova mora pomoci obitelji u njihovoj ambiciji da napreduju na drustvenoj ljestvici. Mary se mora maknuti s puta kako bi se njezina starija sestra Anne...</desc>
@@ -59160,6 +59165,10 @@
 <title>Rip Files 1, ep. 1.</title>
 <desc>The R.I.P. Files</desc>
 </programme>
+<programme start="20270102024000 +0000" stop="20270102031000 +0000" channel="Docubox HD">
+<title>What in the World, ep. 24.</title>
+<desc>What in the World?</desc>
+</programme>
 <programme start="20270101002415 +0000" stop="20270101004800 +0000" channel="Nick Junior De">
 <title>Deer Squad</title>
 <desc>Die Waldtruppe befreit den bosen Baron Bite und seine Helfer aus ihrem Eisgefangnis. // Sir Steel und die Hirsche kampfen zusammen mit Professor Scratch gegen Baron Bite. Aber wer wird gewinnen?</desc>
@@ -60645,6 +60654,10 @@
 <programme start="20270102021722 +0000" stop="20270102023919 +0000" channel="Warner Comedy">
 <title>New Girl</title>
 <desc>Jess begleitet ihre Mitbewohner zur Hochzeit eines Freundes und gibt sich, auf Nicks Wunsch hin, als dessen neue Freundin aus. Schmidt hat wahrenddessen Luxusprobleme, da er zwischen zwei der anwesenden Frauen hin- und hergerissen ist.</desc>
+</programme>
+<programme start="20270102023919 +0000" stop="20270102030147 +0000" channel="Warner Comedy">
+<title>New Girl</title>
+<desc>Nicks Selbstvertrauen erhalt einen herben Schlag, nachdem Jess ihn zufallig nackt sieht. Das hat unerwartete Konsequenzen fur sein Date mit seiner Kollegin Amanda. Winston versucht unterdessen, seine Bildungslucken in Sachen Popkultur zu schliessen.</desc>
 </programme>
 <programme start="20270101001805 +0000" stop="20270101013749 +0000" channel="kabel eins HD">
 <title>Werner - Gekotzt wird spater</title>
